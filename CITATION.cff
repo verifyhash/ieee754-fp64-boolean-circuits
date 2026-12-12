@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these IEEE-754 binary64 Boolean circuits, please cite this release."
+title: "IEEE-754 Binary64 (FP64) Zero-NOT Boolean Circuits (10 Circuits: FP-mul 6,302A / 3.11x Smaller, FP-add 1,809A / AD=72 vs Bristol Fashion)"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/ieee754-fp64-boolean-circuits"

@@ -1,0 +1,25 @@
+{
+  "title": "IEEE-754 Binary64 (FP64) Zero-NOT Boolean Circuits (10-Circuit Pareto Frontier vs Bristol Fashion & ABY)",
+  "upload_type": "software",
+  "description": "<p>Ten verified zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR, XNOR} for full IEEE-754 binary64 floating-point operations (roundTiesToEven, subnormals, +-0, +-Inf, canonical qNaN), advancing the per-primitive Pareto fronts against both Bristol Fashion MPC-Circuits and encryptogroup/ABY (Demmler et al., ACM CCS 2015). Highlights: fp64_mul at 6,302 AND (3.11x fewer than BF 19,626; 1.76x fewer than ABY 11,068 NL) and 8,537 AND / AD=83 / GD=151 (strictly dominating both BF and ABY); fp64_add at 1,809 AND (2.41x fewer than ABY 4,363 NL) and 2,233 AND at matched AD=72; fp64_lt at 330 AND / AD=10 / GD=22 (strictly dominating both BF and ABY); fp64_eq at 198 AND / AD=8; and fp64_floor/ceil Pareto pairs (567 AND min_and; AD=23 / GD=44 min_ad).</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "IEEE-754",
+    "FP64",
+    "floating-point",
+    "Boolean circuit",
+    "Bristol Fashion",
+    "MPC",
+    "FHE",
+    "PPML",
+    "Karatsuba",
+    "Wallace tree",
+    "AND-depth"
+  ],
+  "version": "1.0.0"
+}
